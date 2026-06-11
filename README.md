@@ -1,9 +1,25 @@
-# AI-Based Smart Study Planner
+# AI Based Smart Study Planner
 
-An intelligent study planner agent designed to help students optimize their learning schedules, track progress, and manage tasks efficiently.
+## Description
+AI Based Smart Study Planner is an intelligent AI agent that helps students create personalized study schedules based on their subjects, available time, and learning goals. It assists students in managing their study time efficiently and improving productivity.
 
 ## Features
-- Smart scheduling based on task priority
-- AI-driven study break recommendations
-- Progress tracking dashboard
--
+- Generates personalized study plans
+- Organizes subjects and tasks
+- Helps manage study time effectively
+- Provides study recommendations
+- Improves productivity and learning efficiency
+
+## Objective
+To help students plan and manage their studies effectively using Artificial Intelligence.
+
+## Technologies Used
+- MindPal AI
+- Artificial Intelligence (AI)
+- Natural Language Processing (NLP)
+
+## AI Agent Link
+PASTE_YOUR_AI_AGENT_LINK_HERE
+
+## Author
+Meenakshi G
